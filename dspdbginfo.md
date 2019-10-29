@@ -13,10 +13,9 @@ debugモジュール情報を表示するプログラムです。
 $ dspdbginfo
 
 * 出力サンプル  
-$ dspdbginfo
 
 <pre>
-
+$ dspdbginfo
 </pre>
 
 * クラス図  
