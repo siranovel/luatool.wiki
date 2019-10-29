@@ -1,1 +1,6 @@
-Welcome to the luatool wiki!
+luatool
+=======
+
+* ツールの種類
+  - [dspluainfo](dspluainfo)
+  - [dspdbginfo](dspdbginfo)
