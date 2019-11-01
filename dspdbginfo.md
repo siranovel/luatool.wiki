@@ -7,7 +7,6 @@ debugモジュール情報を表示するプログラムです。
   - debug.getfenv
   - debug.getlocal
   - debug.getregistry
-  - debug.getmetatable
   
 * 使い方  
 $ dspdbginfo
